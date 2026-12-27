@@ -8,10 +8,14 @@ body {
   color: #4a1f2e;
   background: linear-gradient(160deg, #ffe3d1, #ffd6e5) fixed;
 }
-
 h1, h2 { color: #c2255c; }
 h1 { text-align: center; }
-
+#greeting {
+  font-family: "Pacifico", cursive;
+  font-size: 2.2rem;
+  color: #d6336c;
+  text-align: center;
+}
 form {
   display: grid;
   gap: 12px;
@@ -20,18 +24,16 @@ form {
   border-radius: 16px;
   box-shadow: 0 8px 24px rgba(214, 51, 108, 0.18);
 }
-
 label { display: grid; gap: 4px; font-weight: 600; }
-
 input {
   font: inherit;
+  width: 100%;
+  box-sizing: border-box;
   padding: 10px;
   border: 2px solid #ffc2b0;
   border-radius: 10px;
 }
-
 input:focus { outline: 3px solid #ff6f91; }
-
 button {
   font: inherit;
   padding: 8px 14px;
@@ -41,22 +43,17 @@ button {
   color: #a61e4d;
   cursor: pointer;
 }
-
 form button {
   background: linear-gradient(90deg, #c94a12, #d6336c);
   color: white;
   font-weight: 700;
 }
-
 button:hover { filter: brightness(1.08); }
-
 #total, #calorie-total { font-weight: 700; }
-
 ul { list-style: none; padding: 0; }
-
 li {
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
   background: white;
@@ -65,3 +62,4 @@ li {
   border-radius: 12px;
   border-left: 6px solid #ff8a5c;
 }
+li span { flex: 1 1 200px; overflow-wrap: anywhere; }
